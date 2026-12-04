@@ -1,0 +1,237 @@
+{
+ "note": "Fictional scenarios and projections — not facts.",
+ "categories": [
+  {
+   "id": "science",
+   "name": "Science",
+   "description": "Discoveries at the edge of physics and biology.",
+   "entries": [
+    {
+     "year": 2029,
+     "title": "Room-temperature quantum labs",
+     "description": "Imagined: compact quantum devices appear in university labs."
+    },
+    {
+     "year": 2034,
+     "title": "Dark matter mapped",
+     "description": "Imagined: a global survey charts invisible matter across the galaxy."
+    },
+    {
+     "year": 2040,
+     "title": "Synthetic cells",
+     "description": "Imagined: researchers build simple living cells from scratch."
+    },
+    {
+     "year": 2045,
+     "title": "Unified theory draft",
+     "description": "Imagined: a candidate theory links gravity and quantum physics."
+    }
+   ],
+   "accent": "#5ad1ff",
+   "tagline": "What we will finally understand"
+  },
+  {
+   "id": "informatics",
+   "name": "Informatics",
+   "description": "Software, networks and the logic behind them.",
+   "entries": [
+    {
+     "year": 2028,
+     "title": "Self-healing code",
+     "description": "Imagined: programs detect and fix their own bugs."
+    },
+    {
+     "year": 2033,
+     "title": "Planet-wide mesh network",
+     "description": "Imagined: every device forms part of one open network."
+    },
+    {
+     "year": 2038,
+     "title": "Natural-language programming",
+     "description": "Imagined: anyone builds software by describing it."
+    },
+    {
+     "year": 2044,
+     "title": "Unbreakable archives",
+     "description": "Imagined: data survives centuries on durable storage."
+    }
+   ],
+   "accent": "#8b7bff",
+   "tagline": "Code that writes itself"
+  },
+  {
+   "id": "nature",
+   "name": "Nature & Environment",
+   "description": "Forests, oceans and the climate.",
+   "entries": [
+    {
+     "year": 2030,
+     "title": "Reef restoration at scale",
+     "description": "Imagined: heat-tolerant coral recolonises damaged reefs."
+    },
+    {
+     "year": 2035,
+     "title": "Urban rewilding",
+     "description": "Imagined: cities weave forests and wildlife corridors into streets."
+    },
+    {
+     "year": 2041,
+     "title": "Net-zero energy grid",
+     "description": "Imagined: a continent runs entirely on clean power."
+    },
+    {
+     "year": 2046,
+     "title": "Clean skies index",
+     "description": "Imagined: air quality hits record highs worldwide."
+    }
+   ],
+   "accent": "#7dff8a",
+   "tagline": "A planet that heals"
+  },
+  {
+   "id": "technology",
+   "name": "Technology",
+   "description": "Machines and materials that change daily life.",
+   "entries": [
+    {
+     "year": 2027,
+     "title": "Solid-state batteries everywhere",
+     "description": "Imagined: phones charge in minutes and last for days."
+    },
+    {
+     "year": 2032,
+     "title": "Autonomous public transport",
+     "description": "Imagined: driverless shuttles serve most cities."
+    },
+    {
+     "year": 2039,
+     "title": "Home fabrication",
+     "description": "Imagined: households print spare parts on demand."
+    },
+    {
+     "year": 2043,
+     "title": "Fusion pilot plant",
+     "description": "Imagined: a fusion plant feeds a regional grid."
+    }
+   ],
+   "accent": "#ffc857",
+   "tagline": "Machines that disappear into life"
+  },
+  {
+   "id": "music",
+   "name": "Music",
+   "description": "New ways to play, hear and share sound.",
+   "entries": [
+    {
+     "year": 2029,
+     "title": "Immersive listening rooms",
+     "description": "Imagined: albums are experienced as 3D sound spaces."
+    },
+    {
+     "year": 2034,
+     "title": "Interactive instruments",
+     "description": "Imagined: instruments respond to the player's gestures."
+    },
+    {
+     "year": 2040,
+     "title": "Human-machine bands",
+     "description": "Imagined: musicians improvise with AI partners on stage."
+    },
+    {
+     "year": 2045,
+     "title": "Virtual mega-concerts",
+     "description": "Imagined: millions attend a concert from their living rooms."
+    }
+   ],
+   "accent": "#ff5fa2",
+   "tagline": "Sound with no limits"
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "description": "Systems that learn, assist and collaborate.",
+   "entries": [
+    {
+     "year": 2028,
+     "title": "Personal AI tutors",
+     "description": "Imagined: every student has a patient, tailored teacher."
+    },
+    {
+     "year": 2033,
+     "title": "Transparent AI audits",
+     "description": "Imagined: standard tools explain every AI decision."
+    },
+    {
+     "year": 2039,
+     "title": "Scientific co-researchers",
+     "description": "Imagined: AI proposes and tests hypotheses with lab teams."
+    },
+    {
+     "year": 2044,
+     "title": "Shared-values frameworks",
+     "description": "Imagined: nations agree on common rules for AI."
+    }
+   ],
+   "accent": "#3ef2c1",
+   "tagline": "Minds we build together"
+  },
+  {
+   "id": "medicine",
+   "name": "Medicine & Healthcare",
+   "description": "Prevention, treatment and longer healthy lives.",
+   "entries": [
+    {
+     "year": 2030,
+     "title": "Personalised vaccines",
+     "description": "Imagined: vaccines tuned to each person's immune system."
+    },
+    {
+     "year": 2036,
+     "title": "Early-detection scans",
+     "description": "Imagined: one scan screens for dozens of diseases."
+    },
+    {
+     "year": 2041,
+     "title": "Regenerated tissue",
+     "description": "Imagined: damaged organs are repaired with lab-grown tissue."
+    },
+    {
+     "year": 2046,
+     "title": "Global health records",
+     "description": "Imagined: private, portable records follow patients anywhere."
+    }
+   ],
+   "accent": "#ff7a59",
+   "tagline": "More healthy years"
+  },
+  {
+   "id": "space",
+   "name": "Space Exploration",
+   "description": "Journeys beyond our home planet.",
+   "entries": [
+    {
+     "year": 2028,
+     "title": "Permanent lunar base",
+     "description": "Imagined: a small crew lives on the Moon year-round."
+    },
+    {
+     "year": 2035,
+     "title": "Crewed Mars flyby",
+     "description": "Imagined: astronauts circle Mars and return safely."
+    },
+    {
+     "year": 2041,
+     "title": "Asteroid mining demo",
+     "description": "Imagined: a probe returns resources from a metal-rich asteroid."
+    },
+    {
+     "year": 2046,
+     "title": "Orbital habitat opens",
+     "description": "Imagined: a ring-shaped station welcomes visitors."
+    }
+   ],
+   "accent": "#c58bff",
+   "tagline": "Beyond the last horizon"
+  }
+ ]
+}

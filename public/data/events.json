@@ -1,0 +1,162 @@
+[
+    {
+      "id": 1,
+      "year": 2006,
+      "title": "Pluto Is No Longer a Planet",
+      "description": "Scientists change Pluto's status from a planet to a dwarf planet. Suddenly, our Solar System officially has only eight planets!",
+      "category": "Science",
+      "hint": "Remember the tiny world at the edge of our Solar System."
+    },
+    {
+      "id": 2,
+      "year": 2007,
+      "title": "The First iPhone",
+      "description": "Apple introduces the first iPhone, combining a phone, music player and internet browser into one touchscreen device.",
+      "category": "Technology",
+      "hint": "The beginning of a new era of smartphones."
+    },
+    {
+      "id": 3,
+      "year": 2008,
+      "title": "Usain Bolt Breaks World Records",
+      "description": "At the Beijing Olympics, Jamaican runner Usain Bolt wins gold and breaks world records in the 100m and 200m races.",
+      "category": "Sports",
+      "hint": "Think of the fastest man in the world and the Olympic Games in China."
+    },
+    {
+      "id": 4,
+      "year": 2009,
+      "title": "Avatar Takes Over Cinemas",
+      "description": "James Cameron's Avatar introduces audiences to Pandora, a magical-looking world filled with blue Na'vi people and incredible creatures.",
+      "category": "Movies",
+      "hint": "A famous movie about a blue alien world."
+    },
+    {
+      "id": 5,
+      "year": 2010,
+      "title": "Spain Wins the Football World Cup",
+      "description": "Spain wins its first FIFA World Cup, defeating the Netherlands in the final in South Africa.",
+      "category": "Sports",
+      "hint": "The first World Cup ever hosted on the African continent."
+    },
+    {
+      "id": 6,
+      "year": 2011,
+      "title": "Minecraft Is Officially Released",
+      "description": "Minecraft officially launches, letting players build anything they can imagine using blocks. It becomes one of the most popular video games ever.",
+      "category": "Gaming",
+      "hint": "A world made entirely of blocks, creepers and diamonds!"
+    },
+    {
+      "id": 7,
+      "year": 2012,
+      "title": "Gangnam Style Becomes a Global Hit",
+      "description": "PSY's Gangnam Style music video takes the internet by storm, making millions of people around the world dance the famous horse-riding dance.",
+      "category": "Music",
+      "hint": "Oppa Gangnam Style! Remember the famous horse dance?"
+    },
+    {
+      "id": 8,
+      "year": 2013,
+      "title": "Disney's Frozen Is Released",
+      "description": "Disney releases Frozen, introducing Elsa, Anna and Olaf. The song 'Let It Go' becomes a worldwide sensation.",
+      "category": "Movies",
+      "hint": "Do you want to build a snowman?"
+    },
+    {
+      "id": 9,
+      "year": 2014,
+      "title": "Germany Wins the World Cup",
+      "description": "Germany defeats Argentina in Brazil to win the FIFA World Cup. The tournament is also remembered for Germany's incredible 7–1 victory over Brazil.",
+      "category": "Sports",
+      "hint": "The World Cup with the famous 7–1 match against Brazil."
+    },
+    {
+      "id": 10,
+      "year": 2015,
+      "title": "The Minions Get Their Own Movie",
+      "description": "The little yellow characters from Despicable Me star in their own movie, telling the story of their search for the perfect villain to serve.",
+      "category": "Movies",
+      "hint": "Banana! The little yellow characters who speak a funny language."
+    },
+    {
+      "id": 11,
+      "year": 2016,
+      "title": "Pokémon GO Takes Over the World",
+      "description": "Pokémon GO becomes a worldwide phenomenon, allowing players to explore real streets and parks to catch Pokémon using their phones.",
+      "category": "Gaming",
+      "hint": "Players walked outside shouting: 'Gotta catch 'em all!'"
+    },
+    {
+      "id": 12,
+      "year": 2017,
+      "title": "Nintendo Switch Is Released",
+      "description": "Nintendo launches the Switch, a gaming console that can be played on a television or taken anywhere as a portable device.",
+      "category": "Gaming",
+      "hint": "A console that can become both a home and handheld gaming device."
+    },
+    {
+      "id": 13,
+      "year": 2018,
+      "title": "France Wins the World Cup",
+      "description": "France defeats Croatia 4–2 in Russia to become FIFA World Cup champions for the second time.",
+      "category": "Sports",
+      "hint": "The year France celebrated with the famous blue, white and red flag."
+    },
+    {
+      "id": 14,
+      "year": 2019,
+      "title": "Avengers: Endgame Breaks Records",
+      "description": "Iron Man, Captain America, Thor and the other Avengers unite for their biggest battle yet in one of the most successful movies in cinema history.",
+      "category": "Movies",
+      "hint": "The epic final battle against Thanos."
+    },
+    {
+      "id": 15,
+      "year": 2020,
+      "title": "The COVID-19 Pandemic Changes the World",
+      "description": "COVID-19 spreads around the world. Schools close, people stay home, and everyday life changes dramatically.",
+      "category": "Health",
+      "hint": "Remember lockdowns, masks and online classes?"
+    },
+    {
+      "id": 16,
+      "year": 2021,
+      "title": "Spider-Man: No Way Home",
+      "description": "Spider-Man: No Way Home brings together different versions of Spider-Man, creating an unforgettable adventure for Marvel fans.",
+      "category": "Movies",
+      "hint": "Three Spider-Men appear together in one movie!"
+    },
+    {
+      "id": 17,
+      "year": 2022,
+      "title": "Argentina Wins the World Cup",
+      "description": "Lionel Messi finally lifts the FIFA World Cup trophy after Argentina defeats France in a dramatic final in Qatar.",
+      "category": "Sports",
+      "hint": "The year Messi finally achieved his biggest football dream."
+    },
+    {
+      "id": 18,
+      "year": 2023,
+      "title": "The Barbie Movie Becomes a Global Hit",
+      "description": "The Barbie movie takes cinemas by storm, with its pink world, famous characters and worldwide cultural phenomenon.",
+      "category": "Movies",
+      "hint": "Think pink! A famous doll comes to life on the big screen."
+    },
+    {
+      "id": 19,
+      "year": 2024,
+      "title": "The Olympic Games Return to Paris",
+      "description": "Athletes from around the world gather in Paris for the Summer Olympics, celebrating sport and competition under the Eiffel Tower.",
+      "category": "Sports",
+      "hint": "The Olympic rings return to the city of the Eiffel Tower."
+    },
+    {
+      "id": 20,
+      "year": 2025,
+      "title": "Nintendo Switch 2 Arrives",
+      "description": "Nintendo launches the Switch 2, the next generation of its popular gaming console, bringing improved graphics and new ways to play.",
+      "category": "Gaming",
+      "hint": "The successor to the famous Nintendo Switch."
+    }
+  ]
