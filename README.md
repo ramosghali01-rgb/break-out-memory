@@ -5,7 +5,6 @@ npm install
 npm run dev
 ```
 
-Open the URL Vite prints (usually http://localhost:5173).
 
 ## Game
 Level 1: break barriers, catch memory capsules, guess the year of 5 events (picked at random from the pool in `public/data/events.json`). 60 barriers, 8 hide memories, so missing a capsule is fine. 3 lives. Then: victory scene → "best of 2006–2026" reel → Future Archive (fictional 2027–2046 entries).
